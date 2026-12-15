@@ -1,6 +1,5 @@
 import React, { useState } from 'react'; // Import the useState hook
 
-import logo from './logo.svg';
 import './App.css';
 
 // Import dishes from their respective files
